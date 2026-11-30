@@ -30,7 +30,7 @@
     "lastAlertAt": 1795790411105
   },
   "GC=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796046323854
   },
@@ -40,9 +40,9 @@
     "lastAlertAt": 1795790411105
   },
   "GBPUSD=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1795785912070
+    "lastAlertAt": 1796046614680
   },
   "BTC-USD": {
     "zone": "inside",
