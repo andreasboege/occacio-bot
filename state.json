@@ -35,7 +35,7 @@
     "lastAlertAt": 1796046323854
   },
   "NQ=F": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796125516751
   },
