@@ -35,9 +35,9 @@
     "lastAlertAt": 1796046323854
   },
   "NQ=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1795790411105
+    "lastAlertAt": 1796123712829
   },
   "GBPUSD=X": {
     "zone": "inside",
