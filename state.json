@@ -10,9 +10,9 @@
     "lastAlertAt": 1796030710252
   },
   "^FTSE": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796030710252
+    "lastAlertAt": 1796132114053
   },
   "ES=F": {
     "zone": "inside",
@@ -20,9 +20,9 @@
     "lastAlertAt": 1796124316725
   },
   "EURUSD=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1796110811650
+    "lastAlertAt": 1796132114053
   },
   "YM=F": {
     "zone": "inside",
@@ -60,7 +60,7 @@
     "lastAlertAt": 1796043014620
   },
   "CL=F": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796131812023
   }
