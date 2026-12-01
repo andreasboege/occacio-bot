@@ -40,7 +40,7 @@
     "lastAlertAt": 1796125516751
   },
   "GBPUSD=X": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796137829881
   },
@@ -50,7 +50,7 @@
     "lastAlertAt": 1796132713555
   },
   "USDJPY=X": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796137829881
   },
