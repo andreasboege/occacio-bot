@@ -45,7 +45,7 @@
     "lastAlertAt": 1796132414481
   },
   "BTC-USD": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796132713555
   },
@@ -55,9 +55,9 @@
     "lastAlertAt": 1796107214665
   },
   "NG=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796043014620
+    "lastAlertAt": 1796133018511
   },
   "CL=F": {
     "zone": "overbought",
