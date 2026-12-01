@@ -10,7 +10,7 @@
     "lastAlertAt": 1796030710252
   },
   "^FTSE": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796134514439
   },
@@ -20,7 +20,7 @@
     "lastAlertAt": 1796124316725
   },
   "EURUSD=X": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796132114053
   },
@@ -45,7 +45,7 @@
     "lastAlertAt": 1796132414481
   },
   "BTC-USD": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796132713555
   },
