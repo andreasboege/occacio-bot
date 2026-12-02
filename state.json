@@ -1,8 +1,8 @@
 {
   "^FCHI": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796223614039
+    "lastAlertAt": 1796228414250
   },
   "^GDAXI": {
     "zone": "inside",
@@ -10,9 +10,9 @@
     "lastAlertAt": 1796224515551
   },
   "^FTSE": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796226330146
+    "lastAlertAt": 1796228414250
   },
   "ES=F": {
     "zone": "inside",
