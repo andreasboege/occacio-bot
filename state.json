@@ -10,9 +10,9 @@
     "lastAlertAt": 1796030710252
   },
   "^FTSE": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796134514439
+    "lastAlertAt": 1796207430139
   },
   "ES=F": {
     "zone": "inside",
@@ -50,7 +50,7 @@
     "lastAlertAt": 1796132713555
   },
   "USDJPY=X": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796205012196
   },
