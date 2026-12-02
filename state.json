@@ -1,6 +1,6 @@
 {
   "^FCHI": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
     "lastAlertAt": 1796219411855
   },
@@ -45,9 +45,9 @@
     "lastAlertAt": 1796137829881
   },
   "BTC-USD": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1796132713555
+    "lastAlertAt": 1796220915843
   },
   "USDJPY=X": {
     "zone": "inside",
