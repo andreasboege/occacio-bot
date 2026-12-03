@@ -45,7 +45,7 @@
     "lastAlertAt": 1796137829881
   },
   "BTC-USD": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796299822015
   },
@@ -55,7 +55,7 @@
     "lastAlertAt": 1796292013237
   },
   "NG=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796299822015
   },
