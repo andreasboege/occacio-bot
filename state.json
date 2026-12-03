@@ -55,9 +55,9 @@
     "lastAlertAt": 1796315718431
   },
   "NG=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796315131102
+    "lastAlertAt": 1796317514012
   },
   "CL=F": {
     "zone": "inside",
