@@ -30,7 +30,7 @@
     "lastAlertAt": 1796364313554
   },
   "GC=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796364012066
   },
@@ -55,7 +55,7 @@
     "lastAlertAt": 1796315718431
   },
   "NG=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796364012066
   },
