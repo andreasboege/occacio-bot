@@ -15,7 +15,7 @@
     "lastAlertAt": 1796309733921
   },
   "ES=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796364012066
   },
@@ -25,7 +25,7 @@
     "lastAlertAt": 1796196624146
   },
   "YM=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796364313554
   },
@@ -35,7 +35,7 @@
     "lastAlertAt": 1796364012066
   },
   "NQ=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796364012066
   },
@@ -55,7 +55,7 @@
     "lastAlertAt": 1796315718431
   },
   "NG=F": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
     "lastAlertAt": 1796364012066
   },
