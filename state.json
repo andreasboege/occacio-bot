@@ -20,7 +20,7 @@
     "lastAlertAt": 1796364012066
   },
   "EURUSD=X": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
     "lastAlertAt": 1796631316573
   },
@@ -40,9 +40,9 @@
     "lastAlertAt": 1796364012066
   },
   "GBPUSD=X": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796631012713
+    "lastAlertAt": 1796632815250
   },
   "BTC-USD": {
     "zone": "inside",
