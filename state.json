@@ -1,8 +1,8 @@
 {
   "^FCHI": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796228414250
+    "lastAlertAt": 1796636114830
   },
   "^GDAXI": {
     "zone": "inside",
@@ -15,9 +15,9 @@
     "lastAlertAt": 1796309733921
   },
   "ES=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796364012066
+    "lastAlertAt": 1796636114830
   },
   "EURUSD=X": {
     "zone": "inside",
@@ -25,9 +25,9 @@
     "lastAlertAt": 1796631316573
   },
   "YM=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796386516639
+    "lastAlertAt": 1796636114830
   },
   "GC=F": {
     "zone": "inside",
