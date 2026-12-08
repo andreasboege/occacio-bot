@@ -60,8 +60,8 @@
     "lastAlertAt": 1796716511521
   },
   "CL=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796645724877
+    "lastAlertAt": 1796717115354
   }
 }
