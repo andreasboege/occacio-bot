@@ -45,9 +45,9 @@
     "lastAlertAt": 1796799323502
   },
   "BTC-USD": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796745919061
+    "lastAlertAt": 1796800213074
   },
   "USDJPY=X": {
     "zone": "overbought",
