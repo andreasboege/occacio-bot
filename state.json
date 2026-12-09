@@ -1,8 +1,8 @@
 {
   "^FCHI": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796746815682
+    "lastAlertAt": 1796828417672
   },
   "^GDAXI": {
     "zone": "overbought",
@@ -35,7 +35,7 @@
     "lastAlertAt": 1796737213300
   },
   "NQ=F": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796828129130
   },
@@ -45,7 +45,7 @@
     "lastAlertAt": 1796821217443
   },
   "BTC-USD": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796827512664
   },
