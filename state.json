@@ -20,9 +20,9 @@
     "lastAlertAt": 1796721315926
   },
   "EURUSD=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1796739935176
+    "lastAlertAt": 1796799323502
   },
   "YM=F": {
     "zone": "inside",
@@ -40,9 +40,9 @@
     "lastAlertAt": 1796364012066
   },
   "GBPUSD=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1796648718024
+    "lastAlertAt": 1796799323502
   },
   "BTC-USD": {
     "zone": "inside",
@@ -50,7 +50,7 @@
     "lastAlertAt": 1796745919061
   },
   "USDJPY=X": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
     "lastAlertAt": 1796798720732
   },
