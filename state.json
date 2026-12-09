@@ -5,9 +5,9 @@
     "lastAlertAt": 1796746815682
   },
   "^GDAXI": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796818516645
+    "lastAlertAt": 1796828129130
   },
   "^FTSE": {
     "zone": "inside",
@@ -25,9 +25,9 @@
     "lastAlertAt": 1796821217443
   },
   "YM=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796713511428
+    "lastAlertAt": 1796828129130
   },
   "GC=F": {
     "zone": "inside",
@@ -35,9 +35,9 @@
     "lastAlertAt": 1796737213300
   },
   "NQ=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1796364012066
+    "lastAlertAt": 1796828129130
   },
   "GBPUSD=X": {
     "zone": "inside",
