@@ -1,8 +1,8 @@
 {
   "^FCHI": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1796917215646
+    "lastAlertAt": 1796920819293
   },
   "^GDAXI": {
     "zone": "inside",
