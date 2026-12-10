@@ -55,7 +55,7 @@
     "lastAlertAt": 1796798720732
   },
   "NG=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796885113943
   },
