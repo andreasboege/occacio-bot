@@ -20,7 +20,7 @@
     "lastAlertAt": 1796990721578
   },
   "EURUSD=X": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797000613240
   },
@@ -45,7 +45,7 @@
     "lastAlertAt": 1797001216969
   },
   "BTC-USD": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797000613240
   },
