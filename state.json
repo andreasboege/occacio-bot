@@ -1,6 +1,6 @@
 {
   "^FCHI": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796991017664
   },
@@ -15,7 +15,7 @@
     "lastAlertAt": 1796981113814
   },
   "ES=F": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796990721578
   },
@@ -25,7 +25,7 @@
     "lastAlertAt": 1796973312433
   },
   "YM=F": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796991017664
   },
@@ -35,7 +35,7 @@
     "lastAlertAt": 1796981414326
   },
   "NQ=F": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1796990721578
   },
