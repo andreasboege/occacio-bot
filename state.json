@@ -1,6 +1,6 @@
 {
   "^FCHI": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797007509767
   },
@@ -25,9 +25,9 @@
     "lastAlertAt": 1797000613240
   },
   "YM=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1797238214112
+    "lastAlertAt": 1797240319762
   },
   "GC=F": {
     "zone": "inside",
@@ -50,7 +50,7 @@
     "lastAlertAt": 1797000613240
   },
   "USDJPY=X": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797238214112
   },
