@@ -20,7 +20,7 @@
     "lastAlertAt": 1797348314803
   },
   "EURUSD=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
     "lastAlertAt": 1797422112668
   },
@@ -50,9 +50,9 @@
     "lastAlertAt": 1797412814284
   },
   "USDJPY=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1797336612686
+    "lastAlertAt": 1797422715465
   },
   "NG=F": {
     "zone": "inside",
