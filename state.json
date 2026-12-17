@@ -20,9 +20,9 @@
     "lastAlertAt": 1797433521184
   },
   "EURUSD=X": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1797496815393
+    "lastAlertAt": 1797499512488
   },
   "YM=F": {
     "zone": "inside",
