@@ -50,7 +50,7 @@
     "lastAlertAt": 1797605111976
   },
   "USDJPY=X": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797843019932
   },
