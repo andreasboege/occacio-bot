@@ -5,7 +5,7 @@
     "lastAlertAt": 1797606039197
   },
   "^GDAXI": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797858321317
   },
@@ -25,9 +25,9 @@
     "lastAlertAt": 1797605111976
   },
   "YM=F": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1797854718213
+    "lastAlertAt": 1797858937641
   },
   "GC=F": {
     "zone": "inside",
