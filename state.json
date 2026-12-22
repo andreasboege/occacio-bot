@@ -5,7 +5,7 @@
     "lastAlertAt": 1797606039197
   },
   "^GDAXI": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797945615130
   },
