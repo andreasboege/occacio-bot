@@ -15,9 +15,9 @@
     "lastAlertAt": 1797864914499
   },
   "ES=F": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1797611717794
+    "lastAlertAt": 1797945319128
   },
   "EURUSD=X": {
     "zone": "inside",
@@ -30,14 +30,14 @@
     "lastAlertAt": 1797858937641
   },
   "GC=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1797945019401
   },
   "NQ=F": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1797919523128
+    "lastAlertAt": 1797945319128
   },
   "GBPUSD=X": {
     "zone": "inside",
