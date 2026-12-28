@@ -5,9 +5,9 @@
     "lastAlertAt": 1798106425960
   },
   "^GDAXI": {
-    "zone": "inside",
+    "zone": "overbought",
     "failures": 0,
-    "lastAlertAt": 1798029017396
+    "lastAlertAt": 1798471814981
   },
   "^FTSE": {
     "zone": "inside",
@@ -60,7 +60,7 @@
     "lastAlertAt": 1798467618741
   },
   "CL=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1798471229133
   }
