@@ -30,9 +30,9 @@
     "lastAlertAt": 1798534820807
   },
   "GC=F": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1798034718643
+    "lastAlertAt": 1798541114999
   },
   "NQ=F": {
     "zone": "inside",
@@ -45,9 +45,9 @@
     "lastAlertAt": 1798124416932
   },
   "BTC-USD": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1798531349557
+    "lastAlertAt": 1798541114999
   },
   "USDJPY=X": {
     "zone": "inside",
