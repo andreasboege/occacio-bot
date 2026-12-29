@@ -10,7 +10,7 @@
     "lastAlertAt": 1798471814981
   },
   "^FTSE": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1798539918282
   },
@@ -30,7 +30,7 @@
     "lastAlertAt": 1798534820807
   },
   "GC=F": {
-    "zone": "oversold",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1798541114999
   },
