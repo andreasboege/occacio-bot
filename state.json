@@ -25,9 +25,9 @@
     "lastAlertAt": 1798440021677
   },
   "YM=F": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1798126817971
+    "lastAlertAt": 1798534820807
   },
   "GC=F": {
     "zone": "inside",
