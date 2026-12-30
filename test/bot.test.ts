@@ -186,6 +186,16 @@ test("Telegram notifier sends each message to every configured chat", async () =
   }
 });
 
+test("workflow retries state pushes and saves state after check failures", () => {
+  const workflow = readFileSync(new URL("../.github/workflows/rsi-check.yml", import.meta.url), "utf8");
+  const saveStep = workflow.split("      - name: Save state\n")[1]?.split("      # GitHub's cron")[0];
+  assert.ok(saveStep, "missing save-state step");
+  assert.match(saveStep, /if: always\(\)/);
+  assert.match(saveStep, /Saving state \(attempt \$attempt of 4\)/);
+  assert.match(saveStep, /git push origin HEAD:state/);
+  assert.match(saveStep, /Failed to save state after 4 attempts/);
+});
+
 test("workflow scheduling retries failures and reports exhausted retries", () => {
   const workflow = readFileSync(new URL("../.github/workflows/rsi-check.yml", import.meta.url), "utf8");
   const scheduleStep = workflow.split("      - name: Schedule next run\n")[1];

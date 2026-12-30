@@ -43,25 +43,42 @@ jobs:
           TELEGRAM_CHAT_ID_2: ${{ secrets.TELEGRAM_CHAT_ID_2 }}
 
       - name: Save state
+        if: always()
         run: |
           [ -f state/state.json ] || exit 0
           git config user.name "rsi-bot"
           git config user.email "rsi-bot@users.noreply.github.com"
           rm -rf /tmp/state-wt
-          if git fetch origin state --depth=1 2>/dev/null; then
-            git worktree add /tmp/state-wt FETCH_HEAD --detach
-          else
-            git worktree add --detach /tmp/state-wt
-            git -C /tmp/state-wt checkout --orphan state
-            git -C /tmp/state-wt rm -rf . >/dev/null 2>&1 || true
-          fi
-          cp state/state.json /tmp/state-wt/state.json
-          cd /tmp/state-wt
-          git add state.json
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3 4; do
+            echo "Saving state (attempt $attempt of 4)"
+            rm -rf /tmp/state-wt
+            if git fetch origin state --depth=1 2>/dev/null; then
+              git worktree add /tmp/state-wt FETCH_HEAD --detach
+            else
+              git worktree add --detach /tmp/state-wt
+              git -C /tmp/state-wt checkout --orphan state
+              git -C /tmp/state-wt rm -rf . >/dev/null 2>&1 || true
+            fi
+            cp state/state.json /tmp/state-wt/state.json
+            cd /tmp/state-wt
+            git add state.json
+            if git diff --cached --quiet; then
+              exit 0
+            fi
             git commit -m "Update state"
-            git push origin HEAD:state
-          fi
+            if git push origin HEAD:state; then
+              exit 0
+            fi
+            cd "$GITHUB_WORKSPACE"
+            git worktree remove --force /tmp/state-wt
+            if [ "$attempt" -eq 4 ]; then
+              echo "::error::Failed to save state after 4 attempts."
+              exit 1
+            fi
+            delay=$((10 * 2 ** (attempt - 1)))
+            echo "State push failed; retrying in $delay seconds."
+            sleep "$delay"
+          done
 
       # GitHub's cron is unreliable for this repo, so each run re-dispatches itself
       # at the next 5-minute mark. Cron stays as a backup; concurrency drops duplicates.
