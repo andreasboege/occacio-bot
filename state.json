@@ -45,7 +45,7 @@
     "lastAlertAt": 1798566630622
   },
   "BTC-USD": {
-    "zone": "overbought",
+    "zone": "inside",
     "failures": 0,
     "lastAlertAt": 1798640722840
   },
