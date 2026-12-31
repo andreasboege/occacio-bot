@@ -16,27 +16,27 @@
   },
   "ES=F": {
     "zone": "inside",
-    "failures": 52,
+    "failures": 53,
     "lastAlertAt": 1798645539155
   },
   "EURUSD=X": {
-    "zone": "inside",
+    "zone": "oversold",
     "failures": 0,
-    "lastAlertAt": 1798636218404
+    "lastAlertAt": 1798702825508
   },
   "YM=F": {
     "zone": "inside",
-    "failures": 52,
+    "failures": 53,
     "lastAlertAt": 1798534820807
   },
   "GC=F": {
     "zone": "inside",
-    "failures": 52,
+    "failures": 53,
     "lastAlertAt": 1798634430312
   },
   "NQ=F": {
     "zone": "inside",
-    "failures": 52,
+    "failures": 53,
     "lastAlertAt": 1798645539155
   },
   "GBPUSD=X": {
@@ -56,12 +56,12 @@
   },
   "NG=F": {
     "zone": "inside",
-    "failures": 52,
+    "failures": 53,
     "lastAlertAt": 1798634430312
   },
   "CL=F": {
     "zone": "inside",
-    "failures": 51,
+    "failures": 52,
     "lastAlertAt": 1798625420706
   }
 }
